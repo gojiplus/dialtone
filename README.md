@@ -2,6 +2,8 @@
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/gojiplus/dialtone/actions/workflows/R-CMD-check.yml/badge.svg)](https://github.com/gojiplus/dialtone/actions/workflows/R-CMD-check.yml)
+[![CRAN status](https://www.r-pkg.org/badges/version/dialtone)](https://CRAN.R-project.org/package=dialtone)
+[![CRAN downloads](https://cranlogs.r-pkg.org/badges/grand-total/dialtone)](https://CRAN.R-project.org/package=dialtone)
 <!-- badges: end -->
 
 Is this string a valid phone number, what kind is it, which country does it
