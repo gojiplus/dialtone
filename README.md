@@ -1,4 +1,4 @@
-# dialtone
+# dialtone: parse, validate and format phone numbers in R
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/gojiplus/dialtone/actions/workflows/R-CMD-check.yml/badge.svg)](https://github.com/gojiplus/dialtone/actions/workflows/R-CMD-check.yml)
